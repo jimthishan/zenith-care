@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advanced healthcare services with cutting-edge technology and compassionate care">
+    <meta name="theme-color" content="#00d4ff">
+    <title>Zenith Medical Center - Advanced Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <rect width="40" height="40" rx="10" fill="url(#logo-gradient)"/>
+                    <path d="M20 10V30M10 20H30" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop stop-color="#00d4ff"/>
+                            <stop offset="1" stop-color="#7b2ff7"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>ZENITH</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">🏥 Next-Gen Healthcare</div>
+                    <h1>Where <span class="gradient-text">Advanced Technology</span> Meets Human Care</h1>
+                    <p>Experience revolutionary medical treatment powered by advanced diagnostics, robotic surgery, and personalized medicine tailored to your health profile.</p>
+                    <div class="cta-buttons">
+                        <a href="#appointment" class="btn btn-primary">
+                            <span>Book Consultation</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L12 6M16 10L12 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </a>
+                        <a href="#technology" class="btn btn-secondary">Explore Tech</a>
+                    </div>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>99.8%</h3>
+                            <p>AI Accuracy</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>Smart Monitoring</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50K+</h3>
+                            <p>Success Cases</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hologram">
+                        <div class="hologram-ring ring-1"></div>
+                        <div class="hologram-ring ring-2"></div>
+                        <div class="hologram-ring ring-3"></div>
+                        <div class="hologram-core">
+                            <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="30" stroke="url(#pulse-gradient)" stroke-width="2" fill="none">
+                                    <animate attributeName="r" values="30;35;30" dur="2s" repeatCount="indefinite"/>
+                                    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+                                </circle>
+                                <path d="M50 30V70M30 50H70" stroke="#00d4ff" stroke-width="4" stroke-linecap="round"/>
+                                <defs>
+                                    <linearGradient id="pulse-gradient">
+                                        <stop stop-color="#00d4ff"/>
+                                        <stop offset="1" stop-color="#7b2ff7"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Medical Services</div>
+                <h2>Comprehensive <span class="gradient-text">Healthcare Solutions</span></h2>
+            </div>
+            <div class="services-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <section class="technology" id="technology">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Innovation</div>
+                <h2>Cutting-Edge <span class="gradient-text">Medical Technology</span></h2>
+            </div>
+            <div class="tech-grid" id="techGrid"></div>
+        </div>
+    </section>
+
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Expert Team</div>
+                <h2>World-Class <span class="gradient-text">Medical Specialists</span></h2>
+            </div>
+            <div class="doctors-grid" id="doctorsGrid"></div>
+        </div>
+    </section>
+
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-info">
+                    <div class="badge">Get Started</div>
+                    <h2>Book Your <span class="gradient-text">Smart Consultation</span></h2>
+                    <p>Our system will match you with the perfect specialist based on your symptoms and medical history.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span>Instant Pre-Diagnosis</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span>24/7 Virtual Monitoring</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span>Personalized Treatment Plans</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="appointment-form">
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" required placeholder="John Doe">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" required placeholder="+1 (555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time</label>
+                                <select id="time" required>
+                                    <option value="">Select Time</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="department">Department</label>
+                            <select id="department" required>
+                                <option value="">Select Department</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="symptoms">Describe Your Symptoms</label>
+                            <textarea id="symptoms" rows="4" placeholder="Tell us about your condition..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">
+                            <span>Schedule Consultation</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L12 6M16 10L12 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="10" fill="url(#footer-gradient)"/>
+                            <path d="M20 10V30M10 20H30" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="footer-gradient" x1="0" y1="0" x2="40" y2="40">
+                                    <stop stop-color="#00d4ff"/>
+                                    <stop offset="1" stop-color="#7b2ff7"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>ZENITH</span>
+                    </div>
+                    <p>Leading the future of healthcare with speacialized diagnostics and personalized treatment solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#services">Services</a>
+                    <a href="#technology">Technology</a>
+                    <a href="#doctors">Doctors</a>
+                    <a href="#appointment">Appointments</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📍 100 Innovation Drive, Tech Valley</p>
+                    <p>📞 +1 (800) ZENITH-1</p>
+                    <p>✉️ care@zenithmedical.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Emergency</h3>
+                    <p class="emergency-text">24/7 Emergency Services</p>
+                    <a href="tel:911" class="emergency-number">📞 911</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zenith Medical Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

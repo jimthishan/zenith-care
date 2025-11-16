@@ -1,0 +1,90 @@
+{
+  "services": [
+    {
+      "name": "Advanced Diagnostics",
+      "icon": "🔬",
+      "description": "State-of-the-art diagnostic technology analyzes your symptoms and medical history to provide accurate preliminary assessments within seconds."
+    },
+    {
+      "name": "Robotic Surgery",
+      "icon": "🦾",
+      "description": "Precision surgical procedures performed by state-of-the-art robotic systems with expert assistance, ensuring minimal invasion and faster recovery."
+    },
+    {
+      "name": "Genomic Medicine",
+      "icon": "🧬",
+      "description": "Personalized treatment plans based on your unique genetic profile, utilizing cutting-edge DNA sequencing and analysis technology."
+    },
+    {
+      "name": "Telemedicine",
+      "icon": "📱",
+      "description": "Comprehensive virtual consultations with experienced doctors, real-time vitals monitoring, and instant prescription delivery services."
+    },
+    {
+      "name": "Advanced Therapy",
+      "icon": "⚛️",
+      "description": "Revolutionary treatment methods targeting diseases at the cellular level with unprecedented precision and effectiveness."
+    },
+    {
+      "name": "Intensive Care",
+      "icon": "🏥",
+      "description": "Advanced intensive care units with predictive monitoring, automated interventions, and continuous patient care systems."
+    }
+  ],
+  "technology": [
+    {
+      "name": "Digital Imaging",
+      "icon": "🔬",
+      "description": "Ultra-high resolution medical imaging powered by advanced computing for early disease detection and diagnosis."
+    },
+    {
+      "name": "Neural Interface",
+      "icon": "🧠",
+      "description": "Brain-computer interface technology for neurological rehabilitation and cognitive enhancement therapies."
+    },
+    {
+      "name": "3D Bioprinting",
+      "icon": "🖨️",
+      "description": "On-demand organ and tissue printing using patient's own cells for transplantation and reconstruction procedures."
+    },
+    {
+      "name": "Smart Wearables",
+      "icon": "⌚",
+      "description": "Advanced health monitoring devices with predictive analytics for preventive healthcare management and wellness."
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sarah Chen",
+      "specialty": "Chief Diagnostician",
+      "experience": "18 Years Experience",
+      "description": "Pioneer in advanced diagnostics with expertise in complex disease detection. Published 50+ research papers on modern diagnostic methods.",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=500&fit=crop",
+      "phone": "+1-800-555-0101"
+    },
+    {
+      "name": "Dr. Marcus Rodriguez",
+      "specialty": "Robotic Surgery Director",
+      "experience": "22 Years Experience",
+      "description": "Leading expert in robotic-assisted minimally invasive surgery. Performed 3000+ successful procedures with 99.8% success rate.",
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=500&fit=crop",
+      "phone": "+1-800-555-0102"
+    },
+    {
+      "name": "Dr. Priya Patel",
+      "specialty": "Genomic Medicine Lead",
+      "experience": "15 Years Experience",
+      "description": "Specialist in personalized medicine and genetic therapy. Developed breakthrough treatments for rare genetic disorders.",
+      "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=500&fit=crop",
+      "phone": "+1-800-555-0103"
+    },
+    {
+      "name": "Dr. James Mitchell",
+      "specialty": "Neurotechnology Expert",
+      "experience": "20 Years Experience",
+      "description": "Renowned neuroscientist specializing in brain-computer interfaces and neural rehabilitation technologies.",
+      "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=500&fit=crop",
+      "phone": "+1-800-555-0104"
+    }
+  ]
+}
